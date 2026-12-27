@@ -42,7 +42,6 @@ export const metadata: Metadata = {
     'image classification',
     'educational project',
   ],
-  generator: 'v0.app',
   icons: {
     icon: [
       {
