@@ -249,7 +249,7 @@ Try `public/examples/nCT998.jpg`, `public/examples/pCT3824.jpg` and `public/exam
 ## Credits and licences
 
 - **Original model and training code:** [chrispathway/covid-ct-classifier](https://github.com/chrispathway/covid-ct-classifier) — PyTorch notebook, dataset split and trained checkpoint
-- **Web app:** built by [Nityam Jain](https://github.com/N1tyamz) with [Next.js](https://nextjs.org) and [ONNX Runtime Web](https://onnxruntime.ai)
+- **Web app:** built by [Nityam Jain](https://github.com/N1tyamz) with [Next.js](https://nextjs.org) and [ONNX Runtime Web](https://onnxruntime.ai), released under the [MIT License](LICENSE)
 - **Dataset:** [CT Scans for COVID-19 Classification](https://www.kaggle.com/datasets/azaemon/preprocessed-ct-scans-for-covid19) by Abu Zahid Bin Aziz, licensed under CC BY 4.0. The original images are from the [iCTCF](http://ictcf.biocuckoo.cn/) resource: Ning, W. et al., “iCTCF: an integrative resource of chest computed tomography images and clinical features of patients with COVID-19 pneumonia” (2020).
 - **Architecture:** Howard, A. et al., “Searching for MobileNetV3”, ICCV 2019. Pretrained weights from [torchvision](https://pytorch.org/vision/stable/models/mobilenetv3.html).
 
